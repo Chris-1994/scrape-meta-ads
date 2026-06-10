@@ -1,0 +1,6 @@
+# Stage 1 (media prep) dependencies — install into the project .venv.
+# ffmpeg is a host binary (already installed), not a pip package.
+# These versions verified working on Python 3.14 (Apple Silicon).
+scenedetect==0.7
+opencv-python>=4.10
+faster-whisper==1.2.1
